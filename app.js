@@ -203,6 +203,8 @@ function applyCinemaFromHistorical(matrix) {
   }
 
   const matchedCinema = matchHistoricalCinemaName(historicalCinemaRaw);
+  console.log("Historical cinema raw:", historicalCinemaRaw);
+  console.log("Matched cinema:", matchedCinema);   
   if (!matchedCinema) {
     return { found: true, matched: false, raw: historicalCinemaRaw, cinema: "" };
   }
